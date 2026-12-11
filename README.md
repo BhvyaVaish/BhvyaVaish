@@ -34,8 +34,10 @@ basically vibing with Python and numbers.
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BhvyaVaish&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BhvyaVaish&layout=compact&theme=tokyonight" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=BhvyaVaish&rank_icon=github&custom_title=Bhvya%20Vaish&theme=dark_github" />
+  
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=BhvyaVaish&layout=compact&langs_count=5&theme=dark_github" />
+  
 </p>
 
 ---
