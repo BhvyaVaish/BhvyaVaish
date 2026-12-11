@@ -31,10 +31,11 @@ basically vibing with Python and numbers.
 
 ---
 
-## 🔥 GitHub Streak
+## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=BhvyaVaish&theme=tokyonight"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=BhvyaVaish&show_icons=true&theme=tokyonight" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BhvyaVaish&layout=compact&theme=tokyonight" alt="Top languages" />
 </p>
 
 ---
