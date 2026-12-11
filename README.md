@@ -35,7 +35,7 @@ basically vibing with Python and numbers.
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=BhvyaVaish&rank_icon=github&custom_title=Bhvya%20Vaish&theme=dark_github" />
-  
+  <br />
   <img src="https://github-stats-extended.vercel.app/api/top-langs?username=BhvyaVaish&layout=compact&langs_count=5&theme=dark_github" />
   
 </p>
