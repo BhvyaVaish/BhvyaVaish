@@ -26,7 +26,7 @@ basically vibing with Python and numbers.
 ## 🛠️ Things I Use & Love
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,html,css,git,vscode&perline=8&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=python,matlab,sklearn,pytorch,mysql,html,css,git,github,vercel,firebase,vscode,windows&perline=8&theme=dark"/>
   <br />
   <img src="https://github-stats-extended.vercel.app/api/top-langs?username=BhvyaVaish&layout=compact&langs_count=5&theme=dark_github" />
 </p>
